@@ -26,11 +26,9 @@ Contact: linkedin.com/in/johnacairns | youtube.com/@johnacairns | blog: 2ad.com
     <a href="https://www.tiktok.com/@jac1828"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </div>
 
-<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white" /><img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" /><img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" /><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /><img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /><img src="https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black" /><img src="https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=E57324" /><img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=WebAssembly&logoColor=white" /><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" /><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/OpenZeppelin-4E5EE4?logo=OpenZeppelin&logoColor=fff&style=for-the-badge" /><img src="https://img.shields.io/badge/foundry-0f121d?style=for-the-badge&logo=hyperledger&logoColor=white" />
-
 ## You Must Try This
 
-Some of what I build is serious fun. 
+Some of what I build is curious and fun. 
 
 <table>
 <tr>
@@ -79,6 +77,8 @@ for hours, even when your browser throttles the background tab.
 
 ## What I Build
 
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white" /><img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" /><img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" /><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /><img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /><img src="https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black" /><img src="https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=E57324" /><img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=WebAssembly&logoColor=white" /><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" /><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /><img src="https://img.shields.io/badge/OpenZeppelin-4E5EE4?logo=OpenZeppelin&logoColor=fff&style=for-the-badge" /><img src="https://img.shields.io/badge/foundry-0f121d?style=for-the-badge&logo=hyperledger&logoColor=white" />
+
 **[conversant/disruptor](https://github.com/conversant/disruptor)** &nbsp;★ 323 — the highest-performing inter-thread transfer mechanism available in Java: a benchmark-proven ring-buffer `BlockingQueue` on Maven Central (`com.conversantmedia:disruptor`). Shipped as a [Debian / Ubuntu package](https://packages.debian.org/source/stable/conversant-disruptor) and supported by [Apache Log4j 2](https://logging.apache.org/log4j/2.x/manual/appenders/delegating.html) as an async-logging queue.
 
 **[parsm](https://github.com/jac18281828/parsm)** &nbsp;(Rust · [crates.io](https://crates.io/crates/parsm)) — a structured-data processor that auto-detects JSON, CSV, YAML, TOML, logfmt and plain text, then applies a pest PEG-grammar DSL for field extraction, filtering and templating. It ships with eight integration-test suites and full CI/CD.
@@ -116,7 +116,9 @@ for hours, even when your browser throttles the background tab.
 
 - **[mpfib](https://github.com/jac18281828/mpfib)** (C++20) — a hand-written radix-256 `BigInt` with Karatsuba multiplication and fast doubling. Computed F(10,000,000) = 2,089,878 digits and found F(3,340,367) to be a probable prime.
 - **[gofib](https://github.com/jac18281828/gofib)** (Go) — fast-doubling arbitrary-precision Fibonacci, benchmarked across architectures. F(300,000,000) = 62,696,314 digits in 3m26s on Apple M2 Max; beats a Python3 implementation by 15x at F(10M).
-- **[diehard3](https://github.com/jac18281828/diehard3)** (Rust) — a BFS solver for the *Die Hard 3* water-jug problem: measure an exact target volume using any number of containers via fill, drain and pour, plus a puzzle generator.
+- **[diehard3](https://github.com/jac18281828/diehard3)** (Rust) — a BFS solver
+  for the *Die Hard 3* water-jug problem. Generate and solve infinite jug
+  puzzles like the one in the movie.
 
 ## [Latest Videos](https://www.youtube.com/@johnacairns)
 
