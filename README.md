@@ -123,11 +123,11 @@ for hours, even when your browser throttles the background tab.
 ## [Latest Videos](https://www.youtube.com/@johnacairns)
 
 <!-- VIDEO-LIST:START -->
+- [The digits a computer throws away](https://www.youtube.com/watch?v=EOLFUIXS0rw)
 - [Emacs to Claude in One Step](https://www.youtube.com/shorts/u7GRJSUH4QQ)
 - [Save Tokens by Delegated Tool Calls in #claude #ai #promptengineering](https://www.youtube.com/shorts/7Fc4ucj7ANw)
 - [Save 40 Percent on Input Tokens with this Prompt Hack #ai #claude](https://www.youtube.com/shorts/mg83Bu4P84E)
 - [2 commands for every cracked #emacs nerd 🔥🤓#linux](https://www.youtube.com/shorts/T_-Qg7jDe6s)
-- [Every #lightmeter tutorial on YouTube is wrong! 🤓📸 #nikon#sekonic#photography](https://www.youtube.com/shorts/6Q6nfe3Z19E)
 <!-- VIDEO-LIST:END -->
 
 ## [Blog](https://2ad.com)
